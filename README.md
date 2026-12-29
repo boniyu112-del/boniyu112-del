@@ -2,27 +2,34 @@
 
 ## AI Application Engineering | Python | Intelligent Automation
 
-I am a Master's student in Artificial Intelligence at Hawaii Pacific University, with hands-on experience in AI application development, Python automation, business process engineering, and system integration.
+I am a Master's candidate in Artificial Intelligence at Hawaii Pacific University, expected to graduate in May 2027, with hands-on experience in AI-assisted application development, Python automation, business process engineering, and system integration.
 
 My focus is on building reliable AI applications that connect language models, knowledge retrieval, business workflows, and real-world operational systems.
 
 ## Featured Projects
 
-### 1. Enterprise AI Agent & Voice Assistant
+### 1. Enterprise AI Agent Workflow
 
-[View Repository](https://github.com/boniyu112-del/enterprise-ai-agent-workflow)
+[View Repository](https://github.com/boniyu112-del/enterprise-ai-agent-workflow) | [Latest Release — V2.7.0](https://github.com/boniyu112-del/enterprise-ai-agent-workflow/releases/tag/v2.7.0)
 
-A locally hosted AI agent and voice assistant integrating LLMs, tool calling, MCP, knowledge retrieval, and speech-based interaction.
+An AI agent engineering portfolio integrating LLMs, RAG, MCP, workflow automation, security, reliability, and controlled tool execution.
 
-- 10 importable n8n workflows
-- Local Qwen3 inference through Ollama
-- FastAPI and MCP integration
-- Evidence-based answers with source citations
-- Windows speech recognition and text-to-speech
-- 9/9 backend unit tests passed
-- 7/7 HTTP integration smoke tests passed
+**Engineering Highlights**
 
-**Tech Stack:** Python, n8n, FastAPI, MCP, Ollama, Docker, PowerShell
+- LLM Gateway with API budget and request-size controls.
+- RAG evaluation framework and automated quality gates.
+- Prompt injection detection and sensitive data redaction.
+- Retry policies, exponential backoff and circuit breaking.
+- Structured logging, metrics and performance benchmarking.
+- Experimental tool authorization, human approval and audit controls.
+- 187 automated regression tests with cross-platform CI.
+- Docker-based local deployment.
+
+**Validation:** 12 synthetic RAG evaluation cases, 1,440 paired performance measurement requests, verified retrieval response equivalence, and local tool governance simulation.
+
+**Tech Stack:** Python, FastAPI, n8n, MCP, Ollama, Docker, SQLite, Prometheus, GitHub Actions.
+
+**Scope:** Experimental features are evaluated using local and synthetic workloads, not production-scale AI services. Tool governance is validated through standalone simulations and is not yet integrated into live n8n/MCP execution workflows.
 
 ### 2. Enterprise RAG Knowledge Assistant
 
@@ -76,7 +83,7 @@ An anonymized engineering portfolio based on practical experience developing and
 - Automated reporting and system integration
 - Operational troubleshooting and error recovery
 
-Proprietary source code, credentials, and confidential business data are not included.
+The portfolio is intended to demonstrate engineering practices through anonymized examples without disclosing proprietary source code, credentials, or confidential business data.
 
 **Tech Stack:** Python, Selenium, Pandas, Excel, SQLite, Telegram API
 
@@ -84,7 +91,7 @@ Proprietary source code, credentials, and confidential business data are not inc
 
 [View Repository](https://github.com/boniyu112-del/automation-engineering-demo)
 
-An independent Python automation engineering demonstration focused on reliable workflow execution.
+A standalone Python automation engineering demonstration focused on reliable workflow execution.
 
 - Dynamic module loading
 - Batch management
@@ -106,7 +113,12 @@ An independent Python automation engineering demonstration focused on reliable w
 | Databases | SQLite, SQLAlchemy |
 | Development Tools | Git, GitHub, Docker, VS Code |
 | Software Engineering | TDD, SDD, Unit Testing, Integration Testing |
-| Reliability Engineering | Idempotency, Error Recovery, Fault Injection, State Management |
+| AI Security | Prompt Injection Detection, Sensitive Data Redaction, Guardrails |
+| AI Governance | Tool Authorization, Human Approval, Audit Trails |
+| Reliability Engineering | Idempotency, Retry, Circuit Breaking, Error Recovery, Fault Injection |
+| Observability | Structured Logging, Prometheus, Metrics |
+| CI/CD | GitHub Actions, Cross-platform Testing, Docker |
+| Performance Engineering | Profiling, Benchmarking, Caching |
 | Speech Applications | Speech Recognition, Text-to-Speech |
 | AI-Assisted Development | Requirements Analysis, Implementation, Debugging, Testing |
 
@@ -114,7 +126,7 @@ An independent Python automation engineering demonstration focused on reliable w
 
 **Hawaii Pacific University, United States**
 
-Master's Degree in Artificial Intelligence
+Master's Program in Artificial Intelligence (In Progress)
 
 Expected Graduation: May 2027
 
