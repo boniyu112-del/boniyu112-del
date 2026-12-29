@@ -1,10 +1,19 @@
 # Hi, I'm Boni
 
-## AI Application Engineering | Python | Intelligent Automation
+## AI Application Engineering | AI Agents | Enterprise Automation
 
-I am a Master's candidate in Artificial Intelligence at Hawaii Pacific University, expected to graduate in May 2027, with hands-on experience in AI-assisted application development, Python automation, business process engineering, and system integration.
+I build AI applications, intelligent automation systems, and reliable Python-based engineering solutions that connect artificial intelligence with real-world business operations.
 
-My focus is on building reliable AI applications that connect language models, knowledge retrieval, business workflows, and real-world operational systems.
+My experience spans AI agents, RAG, MCP, LLM integration, backend development, multi-site workflow automation, and software reliability engineering.
+
+## Engineering Highlights
+
+- Developed and maintained automated business workflows across nine operational platforms.
+- Built an AI agent engineering portfolio with 187 automated regression tests.
+- Implemented LLM gateways, RAG evaluation frameworks, and automated quality gates.
+- Developed AI security controls, tool authorization, and human approval mechanisms.
+- Implemented Docker-based deployment, cross-platform CI/CD, and automated testing.
+- Experienced in business requirements analysis, system integration, operational troubleshooting, and AI-assisted software development.
 
 ## Featured Projects
 
@@ -12,35 +21,35 @@ My focus is on building reliable AI applications that connect language models, k
 
 [View Repository](https://github.com/boniyu112-del/enterprise-ai-agent-workflow) | [Latest Release — V2.7.0](https://github.com/boniyu112-del/enterprise-ai-agent-workflow/releases/tag/v2.7.0)
 
-An AI agent engineering portfolio integrating LLMs, RAG, MCP, workflow automation, security, reliability, and controlled tool execution.
+An AI application engineering project integrating AI agents, LLMs, RAG, MCP, workflow automation, and software engineering practices.
 
-**Engineering Highlights**
+**Key Achievements**
 
-- LLM Gateway with API budget and request-size controls.
-- RAG evaluation framework and automated quality gates.
-- Prompt injection detection and sensitive data redaction.
-- Retry policies, exponential backoff and circuit breaking.
-- Structured logging, metrics and performance benchmarking.
-- Experimental tool authorization, human approval and audit controls.
-- 187 automated regression tests with cross-platform CI.
-- Docker-based local deployment.
+- 187 automated regression tests.
+- 12 synthetic RAG evaluation cases.
+- 1,440 requests in paired performance experiments.
+- LLM Gateway with API budget and request controls.
+- Automated RAG quality gates.
+- AI security guardrails and sensitive data protection.
+- Retry, exponential backoff, and circuit breaking.
+- Structured logging, metrics, and performance profiling.
+- Local tool governance service with authorization, human approval, and audit controls.
+- Docker deployment and cross-platform GitHub Actions.
 
-**Validation:** 12 synthetic RAG evaluation cases, 1,440 paired performance measurement requests, verified retrieval response equivalence, and local tool governance simulation.
-
-**Tech Stack:** Python, FastAPI, n8n, MCP, Ollama, Docker, SQLite, Prometheus, GitHub Actions.
-
-**Scope:** Experimental features are evaluated using local and synthetic workloads, not production-scale AI services. Tool governance is validated through standalone simulations and is not yet integrated into live n8n/MCP execution workflows.
+**Tech Stack:** Python, FastAPI, n8n, MCP, Ollama, Docker, SQLite, Prometheus, GitHub Actions
 
 ### 2. Enterprise RAG Knowledge Assistant
 
 [View Repository](https://github.com/boniyu112-del/enterprise-rag-knowledge-assistant)
 
-A knowledge retrieval and question-answering project focused on evidence-grounded responses, retrieval reliability, and systematic validation.
+An enterprise knowledge retrieval and question-answering engineering project focused on accurate retrieval, source attribution, and systematic evaluation.
 
 - Knowledge retrieval and LLM integration
+- Evidence-grounded responses
 - Source attribution
 - Input validation and error handling
-- Test-driven development and security testing
+- Test-driven development
+- Automated security and regression testing
 
 **Tech Stack:** Python, RAG, LLMs, Automated Testing
 
@@ -48,10 +57,11 @@ A knowledge retrieval and question-answering project focused on evidence-grounde
 
 [View Repository](https://github.com/boniyu112-del/ai-data-audit-agent)
 
-An MCP-powered data auditing agent for Excel and SQLite reconciliation.
+An MCP-powered data auditing agent designed for structured data investigation and Excel/SQLite reconciliation.
 
-- AI-assisted data investigation
-- Structured and deterministic audit workflows
+- AI-assisted data analysis
+- MCP tool integration
+- Deterministic auditing workflows
 - Fault injection testing
 - Reproducible audit reports
 
@@ -61,12 +71,14 @@ An MCP-powered data auditing agent for Excel and SQLite reconciliation.
 
 [View Repository](https://github.com/boniyu112-del/order-reconciliation-engine)
 
-A Python-based reconciliation engineering project focused on data consistency, maintainability, and reliable business logic.
+A Python-based reconciliation engineering project focused on reliable business logic, data consistency, and database architecture.
 
 - Order reconciliation and data validation
-- Specification-driven development (SDD)
-- Test-driven development (TDD)
-- Database architecture and migration engineering
+- Specification-driven development
+- Test-driven development
+- Database architecture
+- Database migration engineering
+- Structured software testing
 
 **Tech Stack:** Python, SQL, SQLite, SQLAlchemy, Git
 
@@ -74,16 +86,17 @@ A Python-based reconciliation engineering project focused on data consistency, m
 
 [View Repository](https://github.com/boniyu112-del/AI-Application-Engineer-Portfolio)
 
-An anonymized engineering portfolio based on practical experience developing and operating automation systems across nine business platforms.
+An engineering portfolio based on practical experience developing and maintaining automated business operations across nine platforms.
 
 - Multi-site workflow orchestration
 - Scheduled data processing
-- Business rule implementation
+- Business rule automation
 - Duplicate prevention and state management
 - Automated reporting and system integration
-- Operational troubleshooting and error recovery
+- Exception handling and operational troubleshooting
+- Task scheduling and workflow recovery
 
-The portfolio is intended to demonstrate engineering practices through anonymized examples without disclosing proprietary source code, credentials, or confidential business data.
+Engineering practices are demonstrated through anonymized examples.
 
 **Tech Stack:** Python, Selenium, Pandas, Excel, SQLite, Telegram API
 
@@ -91,11 +104,12 @@ The portfolio is intended to demonstrate engineering practices through anonymize
 
 [View Repository](https://github.com/boniyu112-del/automation-engineering-demo)
 
-A standalone Python automation engineering demonstration focused on reliable workflow execution.
+A standalone Python engineering demonstration focused on reliable automated workflow execution.
 
 - Dynamic module loading
 - Batch management
 - Idempotency and duplicate prevention
+- SQLite state management
 - Automated testing
 
 **Tech Stack:** Python, SQLite, Git
@@ -104,42 +118,34 @@ A standalone Python automation engineering demonstration focused on reliable wor
 
 | Area | Technologies and Practices |
 |---|---|
-| AI Application Development | LLM Integration, AI Agents, RAG, MCP, Tool Calling |
+| AI Engineering | AI Agents, RAG, LLM Integration, MCP, Tool Calling |
 | Local AI Models | Ollama, Qwen3 |
 | Programming | Python, SQL, PowerShell |
 | Backend Engineering | FastAPI, REST APIs, Webhooks, Pydantic |
-| Workflow Automation | n8n, Selenium, Workflow Orchestration |
+| Intelligent Automation | n8n, Selenium, Workflow Orchestration |
 | Data Engineering | Pandas, Excel, CSV, JSON, Data Reconciliation |
-| Databases | SQLite, SQLAlchemy |
-| Development Tools | Git, GitHub, Docker, VS Code |
-| Software Engineering | TDD, SDD, Unit Testing, Integration Testing |
-| AI Security | Prompt Injection Detection, Sensitive Data Redaction, Guardrails |
+| Database Engineering | SQLite, SQLAlchemy, Database Migration |
+| AI Security | Prompt Injection Detection, Guardrails, Sensitive Data Redaction |
 | AI Governance | Tool Authorization, Human Approval, Audit Trails |
-| Reliability Engineering | Idempotency, Retry, Circuit Breaking, Error Recovery, Fault Injection |
-| Observability | Structured Logging, Prometheus, Metrics |
-| CI/CD | GitHub Actions, Cross-platform Testing, Docker |
+| Reliability Engineering | Retry, Circuit Breaking, Fault Injection, Idempotency |
+| Observability | Prometheus, Structured Logging, Metrics |
 | Performance Engineering | Profiling, Benchmarking, Caching |
-| Speech Applications | Speech Recognition, Text-to-Speech |
+| DevOps | Docker, GitHub Actions, CI/CD |
+| Software Engineering | TDD, SDD, Unit Testing, Integration Testing |
 | AI-Assisted Development | Requirements Analysis, Implementation, Debugging, Testing |
 
-## Education
+## Professional Strengths
 
-**Hawaii Pacific University, United States**
-
-Master's Program in Artificial Intelligence (In Progress)
-
-Expected Graduation: May 2027
+- AI application engineering and system integration
+- Real-world business process automation
+- Multi-site workflow design and implementation
+- Reliable and maintainable Python development
+- Software testing and engineering quality assurance
+- Operational troubleshooting and problem-solving
+- Translating business requirements into technical solutions
 
 ## Professional Focus
 
-- AI Application Engineering
-- AI Agent and RAG Development
-- Intelligent Workflow Automation
-- Backend Engineering and System Integration
-- Data Processing and Business Automation
+AI Application Engineering | AI Agents | RAG | Intelligent Automation | Backend Engineering | AI System Integration
 
-## Development Philosophy
-
-I use AI-assisted development tools alongside structured requirements, systematic testing, documentation, and practical validation to build reliable software.
-
-My goal is to bridge AI capabilities and real-world business needs through practical, maintainable engineering solutions.
+I focus on turning AI capabilities into practical, reliable, and measurable business solutions.
